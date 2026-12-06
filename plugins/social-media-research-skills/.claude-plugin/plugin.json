@@ -1,0 +1,20 @@
+{
+  "name": "social-media-research-skills",
+  "version": "1.33.0",
+  "description": "20 MIT instruction workflows for cited public social research. Live data requires customer authentication and prepaid API balance; installation and planning do not authorise spending.",
+  "author": {
+    "name": "Ân Vũ",
+    "email": "8651688+thienanblog@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/thienanblog/awesome-ai-agent-skills",
+  "repository": "https://github.com/thienanblog/awesome-ai-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "facebook-ad-creative-research",
+    "instagram-reels-audit",
+    "linkedin-company-research",
+    "pinterest-board-research"
+  ]
+}
