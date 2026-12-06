@@ -55,6 +55,38 @@
       "skills": [
         "office-web-ui-system"
       ]
+    },
+    {
+      "name": "social-media-research-skills",
+      "displayName": "Social Media Evidence Research Skills",
+      "description": "20 MIT instruction workflows for cited public social research. Live data requires customer authentication and prepaid API balance; installation and planning do not authorise spending.",
+      "defaultPrompts": [
+        "Choose the social research skill matching my approved question, target and evidence needs; do not assume the first listed skill applies.",
+        "Plan this research with synthetic supplied records and USD0 live budget first. Treat missing source URLs or metrics as gaps, and do not call paid data operations.",
+        "For explicitly authorised live research, inspect the current operation contract and price, confirm the approved target/page/budget scope, preserve request IDs, and cite only actual returned sources."
+      ],
+      "skills": [
+        "facebook-ad-creative-research",
+        "instagram-reels-audit",
+        "linkedin-company-research",
+        "pinterest-board-research",
+        "reddit-product-feedback",
+        "social-content-change-report",
+        "social-media-campaign-report",
+        "social-media-comment-research",
+        "social-media-competitor-research",
+        "social-media-content-brief",
+        "social-media-creator-discovery",
+        "social-media-faq-research",
+        "social-media-transcript-research",
+        "socialmediascraper-api",
+        "threads-topic-research",
+        "tiktok-creator-shortlist",
+        "tiktok-shop-product-research",
+        "x-brand-conversation-research",
+        "youtube-sponsor-research",
+        "youtube-video-evidence-brief"
+      ]
     }
   ]
 }

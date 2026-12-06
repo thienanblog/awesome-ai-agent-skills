@@ -1,0 +1,35 @@
+{
+  "name": "social-media-research-skills",
+  "version": "1.33.0",
+  "description": "20 MIT instruction workflows for cited public social research. Live data requires customer authentication and prepaid API balance; installation and planning do not authorise spending.",
+  "homepage": "https://github.com/thienanblog/awesome-ai-agent-skills",
+  "repository": "https://github.com/thienanblog/awesome-ai-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "facebook-ad-creative-research",
+    "instagram-reels-audit",
+    "linkedin-company-research",
+    "pinterest-board-research"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Social Media Evidence Research Skills",
+    "shortDescription": "20 MIT instruction workflows for cited public social research. Live data requires customer authentication and prepaid API balance; installation and planning do not authorise spending.",
+    "longDescription": "20 MIT instruction workflows for cited public social research. Live data requires customer authentication and prepaid API balance; installation and planning do not authorise spending.",
+    "developerName": "Ân Vũ",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/thienanblog/awesome-ai-agent-skills",
+    "defaultPrompt": [
+      "Choose the social research skill matching my approved question, target and evidence needs; do not assume the first listed skill applies.",
+      "Plan this research with synthetic supplied records and USD0 live budget first. Treat missing source URLs or metrics as gaps, and do not call paid data operations.",
+      "For explicitly authorised live research, inspect the current operation contract and price, confirm the approved target/page/budget scope, preserve request IDs, and cite only actual returned sources."
+    ],
+    "brandColor": "#10A37F"
+  }
+}
