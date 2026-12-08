@@ -225,6 +225,7 @@ compatibility notes, and the limits of validation.
 | [ui-ux-concept-implementation](./skills/ui-ux-concept-implementation) | Implement a selected mockup, screenshot, or visual reference in an existing project and compare the rendered result. Use when visual fidelity drives the work; use dashboard guidance for operational surfaces when it fits better. |
 | [vps-docker-traefik-deploy](./skills/vps-docker-traefik-deploy) | Prepare or operate production Docker Compose deployments on a VPS with Traefik, DNS, registries, persistent storage, backups, and rollback. Use for production infrastructure and releases, rather than local development. |
 <!-- SKILLS_TABLE_END -->
+| [imba-agent](./skills/imba-agent) | Prepaid IMBA Agent API & MCP skill for virtual Visa/Mastercard cards (3-D Secure), 150+ country travel eSIMs, ~20k gift cards, and KYT address screening with zero crypto-withdrawal endpoints |
 
 ## Plugin Groups
 
