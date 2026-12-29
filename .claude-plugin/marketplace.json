@@ -88,6 +88,25 @@
         "office-web-ui-system"
       ],
       "category": "productivity"
+    },
+    {
+      "name": "health-clinical-skills",
+      "source": "./plugins/health-clinical-skills",
+      "description": "Educational clinical calculator, health quiz methodology, and Vietnam medical directory workflows powered by the zero-auth Health Vietnam Remote MCP server.",
+      "version": "1.32.2",
+      "author": {
+        "name": "Ân Vũ",
+        "email": "8651688+thienanblog@users.noreply.github.com"
+      },
+      "homepage": "https://github.com/thienanblog/awesome-ai-agent-skills",
+      "repository": "https://github.com/thienanblog/awesome-ai-agent-skills",
+      "license": "MIT",
+      "keywords": [
+        "claude-code",
+        "agent-skills",
+        "health-vietnam-clinical-mcp"
+      ],
+      "category": "productivity"
     }
   ]
 }

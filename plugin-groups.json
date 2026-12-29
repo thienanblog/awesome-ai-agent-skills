@@ -55,6 +55,14 @@
       "skills": [
         "office-web-ui-system"
       ]
+    },
+    {
+      "name": "health-clinical-skills",
+      "displayName": "Health & Clinical Skills",
+      "description": "Educational clinical calculator, health quiz methodology, and Vietnam medical directory workflows powered by the zero-auth Health Vietnam Remote MCP server.",
+      "skills": [
+        "health-vietnam-clinical-mcp"
+      ]
     }
   ]
 }

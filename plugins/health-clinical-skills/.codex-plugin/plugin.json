@@ -1,0 +1,31 @@
+{
+  "name": "health-clinical-skills",
+  "version": "1.32.2",
+  "description": "Educational clinical calculator, health quiz methodology, and Vietnam medical directory workflows powered by the zero-auth Health Vietnam Remote MCP server.",
+  "homepage": "https://github.com/thienanblog/awesome-ai-agent-skills",
+  "repository": "https://github.com/thienanblog/awesome-ai-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "health-vietnam-clinical-mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Health & Clinical Skills",
+    "shortDescription": "Educational clinical calculator, health quiz methodology, and Vietnam medical directory workflows powered by the zero-auth Health Vietnam Remote MCP server.",
+    "longDescription": "Educational clinical calculator, health quiz methodology, and Vietnam medical directory workflows powered by the zero-auth Health Vietnam Remote MCP server.",
+    "developerName": "Ân Vũ",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/thienanblog/awesome-ai-agent-skills",
+    "defaultPrompt": [
+      "Use health-vietnam-clinical-mcp to guide this project task.",
+      "Apply health-clinical-skills to review this repository."
+    ],
+    "brandColor": "#10A37F"
+  }
+}
